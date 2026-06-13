@@ -34,26 +34,31 @@ dotnet run --project src/PaymentGateway.Api
 
 Swagger URL http://localhost:5000/swagger
 
-Example Requests
-    Valid Payment
-    {
-        "cardNumber": "2222405343248877",
-        "expiryMonth": 4,
-        "expiryYear": 2030,
-        "currency": "GBP",
-        "amount": 100,
-        "cvv": "123"
-    }
-    Expired Card
-    {
-        "cardNumber": "2222405343248877",
-        "expiryMonth": 1,
-        "expiryYear": 2020,
-        "currency": "GBP",
-        "amount": 100,
-        "cvv": "123"
-    }
+## Example requests
 
+**Valid payment**
+```json
+{
+  "cardNumber": "2222405343248877",
+  "expiryMonth": 4,
+  "expiryYear": 2030,
+  "currency": "GBP",
+  "amount": 100,
+  "cvv": "123"
+}
+```
+
+**Expired card**
+```json
+{
+  "cardNumber": "2222405343248877",
+  "expiryMonth": 1,
+  "expiryYear": 2020,
+  "currency": "GBP",
+  "amount": 100,
+  "cvv": "123"
+}
+```
 
 ### Running the tests
 
